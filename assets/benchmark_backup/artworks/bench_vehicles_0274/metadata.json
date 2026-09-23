@@ -1,0 +1,13 @@
+{
+  "id": "bench_vehicles_0274",
+  "title": "Vehicles #274",
+  "category": "vehicles",
+  "width": 64,
+  "height": 64,
+  "colorCount": 13,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

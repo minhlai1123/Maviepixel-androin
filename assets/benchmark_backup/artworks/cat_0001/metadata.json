@@ -1,0 +1,13 @@
+{
+  "id": "cat_0001",
+  "title": "Orange Kitty",
+  "category": "animals",
+  "width": 64,
+  "height": 64,
+  "colorCount": 12,
+  "source": {
+    "type": "original",
+    "url": null,
+    "license": "CC0 / Public Domain"
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "id": "bench_objects_0108",
+  "title": "Objects #108",
+  "category": "objects",
+  "width": 256,
+  "height": 256,
+  "colorCount": 12,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

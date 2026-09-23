@@ -1,0 +1,13 @@
+{
+  "id": "bench_buildings_0406",
+  "title": "Buildings #406",
+  "category": "buildings",
+  "width": 128,
+  "height": 128,
+  "colorCount": 10,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

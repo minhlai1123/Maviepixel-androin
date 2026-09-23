@@ -1,0 +1,13 @@
+{
+  "id": "bench_fantasy_0409",
+  "title": "Fantasy #409",
+  "category": "fantasy",
+  "width": 32,
+  "height": 32,
+  "colorCount": 15,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

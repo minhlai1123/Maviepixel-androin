@@ -1,0 +1,13 @@
+{
+  "id": "bench_cute_0190",
+  "title": "Cute #190",
+  "category": "cute",
+  "width": 128,
+  "height": 128,
+  "colorCount": 16,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}
