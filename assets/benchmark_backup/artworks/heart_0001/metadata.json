@@ -1,0 +1,13 @@
+{
+  "id": "heart_0001",
+  "title": "Pixel Heart",
+  "category": "cute",
+  "width": 32,
+  "height": 32,
+  "colorCount": 8,
+  "source": {
+    "type": "original",
+    "url": null,
+    "license": "CC0 / Public Domain"
+  }
+}

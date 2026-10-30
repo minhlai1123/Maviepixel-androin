@@ -1,0 +1,22 @@
+{
+  "id": "prod_flowers_0012",
+  "title": "Pink Carnation",
+  "category": "flowers",
+  "width": 64,
+  "height": 64,
+  "colorCount": 11,
+  "author": "MAVIE",
+  "license": "CC0 1.0 Universal",
+  "status": "verified",
+  "source": {
+    "type": "original",
+    "url": "",
+    "license": "CC0 1.0 Universal",
+    "author": "MAVIE",
+    "license_url": "https://creativecommons.org/publicdomain/zero/1.0/",
+    "attribution_required": false,
+    "commercial_use_allowed": true,
+    "status": "verified",
+    "source": "Original Work"
+  }
+}

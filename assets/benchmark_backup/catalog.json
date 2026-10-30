@@ -1,0 +1,5036 @@
+{
+  "version": 1,
+  "total": 503,
+  "artworks": [
+    {
+      "id": "bench_animals_0001",
+      "title": "Animals #001",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0001/preview.webp",
+      "data": "artworks/bench_animals_0001/coloring.json"
+    },
+    {
+      "id": "bench_animals_0011",
+      "title": "Animals #011",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0011/preview.webp",
+      "data": "artworks/bench_animals_0011/coloring.json"
+    },
+    {
+      "id": "bench_animals_0021",
+      "title": "Animals #021",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0021/preview.webp",
+      "data": "artworks/bench_animals_0021/coloring.json"
+    },
+    {
+      "id": "bench_animals_0031",
+      "title": "Animals #031",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0031/preview.webp",
+      "data": "artworks/bench_animals_0031/coloring.json"
+    },
+    {
+      "id": "bench_animals_0041",
+      "title": "Animals #041",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0041/preview.webp",
+      "data": "artworks/bench_animals_0041/coloring.json"
+    },
+    {
+      "id": "bench_animals_0051",
+      "title": "Animals #051",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0051/preview.webp",
+      "data": "artworks/bench_animals_0051/coloring.json"
+    },
+    {
+      "id": "bench_animals_0061",
+      "title": "Animals #061",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0061/preview.webp",
+      "data": "artworks/bench_animals_0061/coloring.json"
+    },
+    {
+      "id": "bench_animals_0071",
+      "title": "Animals #071",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0071/preview.webp",
+      "data": "artworks/bench_animals_0071/coloring.json"
+    },
+    {
+      "id": "bench_animals_0081",
+      "title": "Animals #081",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0081/preview.webp",
+      "data": "artworks/bench_animals_0081/coloring.json"
+    },
+    {
+      "id": "bench_animals_0091",
+      "title": "Animals #091",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0091/preview.webp",
+      "data": "artworks/bench_animals_0091/coloring.json"
+    },
+    {
+      "id": "bench_animals_0101",
+      "title": "Animals #101",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0101/preview.webp",
+      "data": "artworks/bench_animals_0101/coloring.json"
+    },
+    {
+      "id": "bench_animals_0111",
+      "title": "Animals #111",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0111/preview.webp",
+      "data": "artworks/bench_animals_0111/coloring.json"
+    },
+    {
+      "id": "bench_animals_0121",
+      "title": "Animals #121",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0121/preview.webp",
+      "data": "artworks/bench_animals_0121/coloring.json"
+    },
+    {
+      "id": "bench_animals_0131",
+      "title": "Animals #131",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0131/preview.webp",
+      "data": "artworks/bench_animals_0131/coloring.json"
+    },
+    {
+      "id": "bench_animals_0141",
+      "title": "Animals #141",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0141/preview.webp",
+      "data": "artworks/bench_animals_0141/coloring.json"
+    },
+    {
+      "id": "bench_animals_0151",
+      "title": "Animals #151",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0151/preview.webp",
+      "data": "artworks/bench_animals_0151/coloring.json"
+    },
+    {
+      "id": "bench_animals_0161",
+      "title": "Animals #161",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0161/preview.webp",
+      "data": "artworks/bench_animals_0161/coloring.json"
+    },
+    {
+      "id": "bench_animals_0171",
+      "title": "Animals #171",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_animals_0171/preview.webp",
+      "data": "artworks/bench_animals_0171/coloring.json"
+    },
+    {
+      "id": "bench_animals_0181",
+      "title": "Animals #181",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0181/preview.webp",
+      "data": "artworks/bench_animals_0181/coloring.json"
+    },
+    {
+      "id": "bench_animals_0191",
+      "title": "Animals #191",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0191/preview.webp",
+      "data": "artworks/bench_animals_0191/coloring.json"
+    },
+    {
+      "id": "bench_animals_0201",
+      "title": "Animals #201",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0201/preview.webp",
+      "data": "artworks/bench_animals_0201/coloring.json"
+    },
+    {
+      "id": "bench_animals_0211",
+      "title": "Animals #211",
+      "category": "animals",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0211/preview.webp",
+      "data": "artworks/bench_animals_0211/coloring.json"
+    },
+    {
+      "id": "bench_animals_0221",
+      "title": "Animals #221",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0221/preview.webp",
+      "data": "artworks/bench_animals_0221/coloring.json"
+    },
+    {
+      "id": "bench_animals_0231",
+      "title": "Animals #231",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0231/preview.webp",
+      "data": "artworks/bench_animals_0231/coloring.json"
+    },
+    {
+      "id": "bench_animals_0241",
+      "title": "Animals #241",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0241/preview.webp",
+      "data": "artworks/bench_animals_0241/coloring.json"
+    },
+    {
+      "id": "bench_animals_0251",
+      "title": "Animals #251",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/bench_animals_0251/preview.webp",
+      "data": "artworks/bench_animals_0251/coloring.json"
+    },
+    {
+      "id": "bench_animals_0261",
+      "title": "Animals #261",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0261/preview.webp",
+      "data": "artworks/bench_animals_0261/coloring.json"
+    },
+    {
+      "id": "bench_animals_0271",
+      "title": "Animals #271",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0271/preview.webp",
+      "data": "artworks/bench_animals_0271/coloring.json"
+    },
+    {
+      "id": "bench_animals_0281",
+      "title": "Animals #281",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_animals_0281/preview.webp",
+      "data": "artworks/bench_animals_0281/coloring.json"
+    },
+    {
+      "id": "bench_animals_0291",
+      "title": "Animals #291",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0291/preview.webp",
+      "data": "artworks/bench_animals_0291/coloring.json"
+    },
+    {
+      "id": "bench_animals_0301",
+      "title": "Animals #301",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0301/preview.webp",
+      "data": "artworks/bench_animals_0301/coloring.json"
+    },
+    {
+      "id": "bench_animals_0311",
+      "title": "Animals #311",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0311/preview.webp",
+      "data": "artworks/bench_animals_0311/coloring.json"
+    },
+    {
+      "id": "bench_animals_0321",
+      "title": "Animals #321",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0321/preview.webp",
+      "data": "artworks/bench_animals_0321/coloring.json"
+    },
+    {
+      "id": "bench_animals_0331",
+      "title": "Animals #331",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0331/preview.webp",
+      "data": "artworks/bench_animals_0331/coloring.json"
+    },
+    {
+      "id": "bench_animals_0341",
+      "title": "Animals #341",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0341/preview.webp",
+      "data": "artworks/bench_animals_0341/coloring.json"
+    },
+    {
+      "id": "bench_animals_0351",
+      "title": "Animals #351",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0351/preview.webp",
+      "data": "artworks/bench_animals_0351/coloring.json"
+    },
+    {
+      "id": "bench_animals_0361",
+      "title": "Animals #361",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_animals_0361/preview.webp",
+      "data": "artworks/bench_animals_0361/coloring.json"
+    },
+    {
+      "id": "bench_animals_0371",
+      "title": "Animals #371",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_animals_0371/preview.webp",
+      "data": "artworks/bench_animals_0371/coloring.json"
+    },
+    {
+      "id": "bench_animals_0381",
+      "title": "Animals #381",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0381/preview.webp",
+      "data": "artworks/bench_animals_0381/coloring.json"
+    },
+    {
+      "id": "bench_animals_0391",
+      "title": "Animals #391",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0391/preview.webp",
+      "data": "artworks/bench_animals_0391/coloring.json"
+    },
+    {
+      "id": "bench_animals_0401",
+      "title": "Animals #401",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0401/preview.webp",
+      "data": "artworks/bench_animals_0401/coloring.json"
+    },
+    {
+      "id": "bench_animals_0411",
+      "title": "Animals #411",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0411/preview.webp",
+      "data": "artworks/bench_animals_0411/coloring.json"
+    },
+    {
+      "id": "bench_animals_0421",
+      "title": "Animals #421",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0421/preview.webp",
+      "data": "artworks/bench_animals_0421/coloring.json"
+    },
+    {
+      "id": "bench_animals_0431",
+      "title": "Animals #431",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_animals_0431/preview.webp",
+      "data": "artworks/bench_animals_0431/coloring.json"
+    },
+    {
+      "id": "bench_animals_0441",
+      "title": "Animals #441",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 14,
+      "preview": "artworks/bench_animals_0441/preview.webp",
+      "data": "artworks/bench_animals_0441/coloring.json"
+    },
+    {
+      "id": "bench_animals_0451",
+      "title": "Animals #451",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_animals_0451/preview.webp",
+      "data": "artworks/bench_animals_0451/coloring.json"
+    },
+    {
+      "id": "bench_animals_0461",
+      "title": "Animals #461",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_animals_0461/preview.webp",
+      "data": "artworks/bench_animals_0461/coloring.json"
+    },
+    {
+      "id": "bench_animals_0471",
+      "title": "Animals #471",
+      "category": "animals",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_animals_0471/preview.webp",
+      "data": "artworks/bench_animals_0471/coloring.json"
+    },
+    {
+      "id": "bench_animals_0481",
+      "title": "Animals #481",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_animals_0481/preview.webp",
+      "data": "artworks/bench_animals_0481/coloring.json"
+    },
+    {
+      "id": "bench_animals_0491",
+      "title": "Animals #491",
+      "category": "animals",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/bench_animals_0491/preview.webp",
+      "data": "artworks/bench_animals_0491/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0006",
+      "title": "Buildings #006",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0006/preview.webp",
+      "data": "artworks/bench_buildings_0006/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0016",
+      "title": "Buildings #016",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0016/preview.webp",
+      "data": "artworks/bench_buildings_0016/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0026",
+      "title": "Buildings #026",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_buildings_0026/preview.webp",
+      "data": "artworks/bench_buildings_0026/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0036",
+      "title": "Buildings #036",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0036/preview.webp",
+      "data": "artworks/bench_buildings_0036/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0046",
+      "title": "Buildings #046",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0046/preview.webp",
+      "data": "artworks/bench_buildings_0046/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0056",
+      "title": "Buildings #056",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0056/preview.webp",
+      "data": "artworks/bench_buildings_0056/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0066",
+      "title": "Buildings #066",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0066/preview.webp",
+      "data": "artworks/bench_buildings_0066/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0076",
+      "title": "Buildings #076",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_buildings_0076/preview.webp",
+      "data": "artworks/bench_buildings_0076/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0086",
+      "title": "Buildings #086",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/bench_buildings_0086/preview.webp",
+      "data": "artworks/bench_buildings_0086/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0096",
+      "title": "Buildings #096",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0096/preview.webp",
+      "data": "artworks/bench_buildings_0096/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0106",
+      "title": "Buildings #106",
+      "category": "buildings",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0106/preview.webp",
+      "data": "artworks/bench_buildings_0106/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0116",
+      "title": "Buildings #116",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_buildings_0116/preview.webp",
+      "data": "artworks/bench_buildings_0116/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0126",
+      "title": "Buildings #126",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0126/preview.webp",
+      "data": "artworks/bench_buildings_0126/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0136",
+      "title": "Buildings #136",
+      "category": "buildings",
+      "width": 256,
+      "height": 256,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0136/preview.webp",
+      "data": "artworks/bench_buildings_0136/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0146",
+      "title": "Buildings #146",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_buildings_0146/preview.webp",
+      "data": "artworks/bench_buildings_0146/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0156",
+      "title": "Buildings #156",
+      "category": "buildings",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0156/preview.webp",
+      "data": "artworks/bench_buildings_0156/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0166",
+      "title": "Buildings #166",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_buildings_0166/preview.webp",
+      "data": "artworks/bench_buildings_0166/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0176",
+      "title": "Buildings #176",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0176/preview.webp",
+      "data": "artworks/bench_buildings_0176/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0186",
+      "title": "Buildings #186",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0186/preview.webp",
+      "data": "artworks/bench_buildings_0186/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0196",
+      "title": "Buildings #196",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0196/preview.webp",
+      "data": "artworks/bench_buildings_0196/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0206",
+      "title": "Buildings #206",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_buildings_0206/preview.webp",
+      "data": "artworks/bench_buildings_0206/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0216",
+      "title": "Buildings #216",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0216/preview.webp",
+      "data": "artworks/bench_buildings_0216/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0226",
+      "title": "Buildings #226",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_buildings_0226/preview.webp",
+      "data": "artworks/bench_buildings_0226/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0236",
+      "title": "Buildings #236",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0236/preview.webp",
+      "data": "artworks/bench_buildings_0236/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0246",
+      "title": "Buildings #246",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_buildings_0246/preview.webp",
+      "data": "artworks/bench_buildings_0246/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0256",
+      "title": "Buildings #256",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0256/preview.webp",
+      "data": "artworks/bench_buildings_0256/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0266",
+      "title": "Buildings #266",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0266/preview.webp",
+      "data": "artworks/bench_buildings_0266/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0276",
+      "title": "Buildings #276",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_buildings_0276/preview.webp",
+      "data": "artworks/bench_buildings_0276/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0286",
+      "title": "Buildings #286",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0286/preview.webp",
+      "data": "artworks/bench_buildings_0286/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0296",
+      "title": "Buildings #296",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0296/preview.webp",
+      "data": "artworks/bench_buildings_0296/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0306",
+      "title": "Buildings #306",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0306/preview.webp",
+      "data": "artworks/bench_buildings_0306/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0316",
+      "title": "Buildings #316",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0316/preview.webp",
+      "data": "artworks/bench_buildings_0316/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0326",
+      "title": "Buildings #326",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_buildings_0326/preview.webp",
+      "data": "artworks/bench_buildings_0326/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0336",
+      "title": "Buildings #336",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0336/preview.webp",
+      "data": "artworks/bench_buildings_0336/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0346",
+      "title": "Buildings #346",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0346/preview.webp",
+      "data": "artworks/bench_buildings_0346/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0356",
+      "title": "Buildings #356",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0356/preview.webp",
+      "data": "artworks/bench_buildings_0356/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0366",
+      "title": "Buildings #366",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_buildings_0366/preview.webp",
+      "data": "artworks/bench_buildings_0366/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0376",
+      "title": "Buildings #376",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0376/preview.webp",
+      "data": "artworks/bench_buildings_0376/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0386",
+      "title": "Buildings #386",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0386/preview.webp",
+      "data": "artworks/bench_buildings_0386/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0396",
+      "title": "Buildings #396",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0396/preview.webp",
+      "data": "artworks/bench_buildings_0396/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0406",
+      "title": "Buildings #406",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_buildings_0406/preview.webp",
+      "data": "artworks/bench_buildings_0406/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0416",
+      "title": "Buildings #416",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_buildings_0416/preview.webp",
+      "data": "artworks/bench_buildings_0416/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0426",
+      "title": "Buildings #426",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_buildings_0426/preview.webp",
+      "data": "artworks/bench_buildings_0426/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0436",
+      "title": "Buildings #436",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0436/preview.webp",
+      "data": "artworks/bench_buildings_0436/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0446",
+      "title": "Buildings #446",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0446/preview.webp",
+      "data": "artworks/bench_buildings_0446/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0456",
+      "title": "Buildings #456",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0456/preview.webp",
+      "data": "artworks/bench_buildings_0456/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0466",
+      "title": "Buildings #466",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0466/preview.webp",
+      "data": "artworks/bench_buildings_0466/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0476",
+      "title": "Buildings #476",
+      "category": "buildings",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_buildings_0476/preview.webp",
+      "data": "artworks/bench_buildings_0476/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0486",
+      "title": "Buildings #486",
+      "category": "buildings",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_buildings_0486/preview.webp",
+      "data": "artworks/bench_buildings_0486/coloring.json"
+    },
+    {
+      "id": "bench_buildings_0496",
+      "title": "Buildings #496",
+      "category": "buildings",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_buildings_0496/preview.webp",
+      "data": "artworks/bench_buildings_0496/coloring.json"
+    },
+    {
+      "id": "bench_cute_0010",
+      "title": "Cute #010",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0010/preview.webp",
+      "data": "artworks/bench_cute_0010/coloring.json"
+    },
+    {
+      "id": "bench_cute_0020",
+      "title": "Cute #020",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_cute_0020/preview.webp",
+      "data": "artworks/bench_cute_0020/coloring.json"
+    },
+    {
+      "id": "bench_cute_0030",
+      "title": "Cute #030",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0030/preview.webp",
+      "data": "artworks/bench_cute_0030/coloring.json"
+    },
+    {
+      "id": "bench_cute_0040",
+      "title": "Cute #040",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_cute_0040/preview.webp",
+      "data": "artworks/bench_cute_0040/coloring.json"
+    },
+    {
+      "id": "bench_cute_0050",
+      "title": "Cute #050",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0050/preview.webp",
+      "data": "artworks/bench_cute_0050/coloring.json"
+    },
+    {
+      "id": "bench_cute_0060",
+      "title": "Cute #060",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0060/preview.webp",
+      "data": "artworks/bench_cute_0060/coloring.json"
+    },
+    {
+      "id": "bench_cute_0070",
+      "title": "Cute #070",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/bench_cute_0070/preview.webp",
+      "data": "artworks/bench_cute_0070/coloring.json"
+    },
+    {
+      "id": "bench_cute_0080",
+      "title": "Cute #080",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0080/preview.webp",
+      "data": "artworks/bench_cute_0080/coloring.json"
+    },
+    {
+      "id": "bench_cute_0090",
+      "title": "Cute #090",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_cute_0090/preview.webp",
+      "data": "artworks/bench_cute_0090/coloring.json"
+    },
+    {
+      "id": "bench_cute_0100",
+      "title": "Cute #100",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_cute_0100/preview.webp",
+      "data": "artworks/bench_cute_0100/coloring.json"
+    },
+    {
+      "id": "bench_cute_0110",
+      "title": "Cute #110",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0110/preview.webp",
+      "data": "artworks/bench_cute_0110/coloring.json"
+    },
+    {
+      "id": "bench_cute_0120",
+      "title": "Cute #120",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0120/preview.webp",
+      "data": "artworks/bench_cute_0120/coloring.json"
+    },
+    {
+      "id": "bench_cute_0130",
+      "title": "Cute #130",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0130/preview.webp",
+      "data": "artworks/bench_cute_0130/coloring.json"
+    },
+    {
+      "id": "bench_cute_0140",
+      "title": "Cute #140",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_cute_0140/preview.webp",
+      "data": "artworks/bench_cute_0140/coloring.json"
+    },
+    {
+      "id": "bench_cute_0150",
+      "title": "Cute #150",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_cute_0150/preview.webp",
+      "data": "artworks/bench_cute_0150/coloring.json"
+    },
+    {
+      "id": "bench_cute_0160",
+      "title": "Cute #160",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_cute_0160/preview.webp",
+      "data": "artworks/bench_cute_0160/coloring.json"
+    },
+    {
+      "id": "bench_cute_0170",
+      "title": "Cute #170",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0170/preview.webp",
+      "data": "artworks/bench_cute_0170/coloring.json"
+    },
+    {
+      "id": "bench_cute_0180",
+      "title": "Cute #180",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0180/preview.webp",
+      "data": "artworks/bench_cute_0180/coloring.json"
+    },
+    {
+      "id": "bench_cute_0190",
+      "title": "Cute #190",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0190/preview.webp",
+      "data": "artworks/bench_cute_0190/coloring.json"
+    },
+    {
+      "id": "bench_cute_0200",
+      "title": "Cute #200",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0200/preview.webp",
+      "data": "artworks/bench_cute_0200/coloring.json"
+    },
+    {
+      "id": "bench_cute_0210",
+      "title": "Cute #210",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0210/preview.webp",
+      "data": "artworks/bench_cute_0210/coloring.json"
+    },
+    {
+      "id": "bench_cute_0220",
+      "title": "Cute #220",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_cute_0220/preview.webp",
+      "data": "artworks/bench_cute_0220/coloring.json"
+    },
+    {
+      "id": "bench_cute_0230",
+      "title": "Cute #230",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_cute_0230/preview.webp",
+      "data": "artworks/bench_cute_0230/coloring.json"
+    },
+    {
+      "id": "bench_cute_0240",
+      "title": "Cute #240",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0240/preview.webp",
+      "data": "artworks/bench_cute_0240/coloring.json"
+    },
+    {
+      "id": "bench_cute_0250",
+      "title": "Cute #250",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0250/preview.webp",
+      "data": "artworks/bench_cute_0250/coloring.json"
+    },
+    {
+      "id": "bench_cute_0260",
+      "title": "Cute #260",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0260/preview.webp",
+      "data": "artworks/bench_cute_0260/coloring.json"
+    },
+    {
+      "id": "bench_cute_0270",
+      "title": "Cute #270",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0270/preview.webp",
+      "data": "artworks/bench_cute_0270/coloring.json"
+    },
+    {
+      "id": "bench_cute_0280",
+      "title": "Cute #280",
+      "category": "cute",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0280/preview.webp",
+      "data": "artworks/bench_cute_0280/coloring.json"
+    },
+    {
+      "id": "bench_cute_0290",
+      "title": "Cute #290",
+      "category": "cute",
+      "width": 256,
+      "height": 256,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0290/preview.webp",
+      "data": "artworks/bench_cute_0290/coloring.json"
+    },
+    {
+      "id": "bench_cute_0300",
+      "title": "Cute #300",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0300/preview.webp",
+      "data": "artworks/bench_cute_0300/coloring.json"
+    },
+    {
+      "id": "bench_cute_0310",
+      "title": "Cute #310",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0310/preview.webp",
+      "data": "artworks/bench_cute_0310/coloring.json"
+    },
+    {
+      "id": "bench_cute_0320",
+      "title": "Cute #320",
+      "category": "cute",
+      "width": 256,
+      "height": 256,
+      "colorCount": 13,
+      "preview": "artworks/bench_cute_0320/preview.webp",
+      "data": "artworks/bench_cute_0320/coloring.json"
+    },
+    {
+      "id": "bench_cute_0330",
+      "title": "Cute #330",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0330/preview.webp",
+      "data": "artworks/bench_cute_0330/coloring.json"
+    },
+    {
+      "id": "bench_cute_0340",
+      "title": "Cute #340",
+      "category": "cute",
+      "width": 256,
+      "height": 256,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0340/preview.webp",
+      "data": "artworks/bench_cute_0340/coloring.json"
+    },
+    {
+      "id": "bench_cute_0350",
+      "title": "Cute #350",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0350/preview.webp",
+      "data": "artworks/bench_cute_0350/coloring.json"
+    },
+    {
+      "id": "bench_cute_0360",
+      "title": "Cute #360",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0360/preview.webp",
+      "data": "artworks/bench_cute_0360/coloring.json"
+    },
+    {
+      "id": "bench_cute_0370",
+      "title": "Cute #370",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0370/preview.webp",
+      "data": "artworks/bench_cute_0370/coloring.json"
+    },
+    {
+      "id": "bench_cute_0380",
+      "title": "Cute #380",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_cute_0380/preview.webp",
+      "data": "artworks/bench_cute_0380/coloring.json"
+    },
+    {
+      "id": "bench_cute_0390",
+      "title": "Cute #390",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0390/preview.webp",
+      "data": "artworks/bench_cute_0390/coloring.json"
+    },
+    {
+      "id": "bench_cute_0400",
+      "title": "Cute #400",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_cute_0400/preview.webp",
+      "data": "artworks/bench_cute_0400/coloring.json"
+    },
+    {
+      "id": "bench_cute_0410",
+      "title": "Cute #410",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0410/preview.webp",
+      "data": "artworks/bench_cute_0410/coloring.json"
+    },
+    {
+      "id": "bench_cute_0420",
+      "title": "Cute #420",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0420/preview.webp",
+      "data": "artworks/bench_cute_0420/coloring.json"
+    },
+    {
+      "id": "bench_cute_0430",
+      "title": "Cute #430",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0430/preview.webp",
+      "data": "artworks/bench_cute_0430/coloring.json"
+    },
+    {
+      "id": "bench_cute_0440",
+      "title": "Cute #440",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_cute_0440/preview.webp",
+      "data": "artworks/bench_cute_0440/coloring.json"
+    },
+    {
+      "id": "bench_cute_0450",
+      "title": "Cute #450",
+      "category": "cute",
+      "width": 256,
+      "height": 256,
+      "colorCount": 15,
+      "preview": "artworks/bench_cute_0450/preview.webp",
+      "data": "artworks/bench_cute_0450/coloring.json"
+    },
+    {
+      "id": "bench_cute_0460",
+      "title": "Cute #460",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_cute_0460/preview.webp",
+      "data": "artworks/bench_cute_0460/coloring.json"
+    },
+    {
+      "id": "bench_cute_0470",
+      "title": "Cute #470",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_cute_0470/preview.webp",
+      "data": "artworks/bench_cute_0470/coloring.json"
+    },
+    {
+      "id": "bench_cute_0480",
+      "title": "Cute #480",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0480/preview.webp",
+      "data": "artworks/bench_cute_0480/coloring.json"
+    },
+    {
+      "id": "bench_cute_0490",
+      "title": "Cute #490",
+      "category": "cute",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_cute_0490/preview.webp",
+      "data": "artworks/bench_cute_0490/coloring.json"
+    },
+    {
+      "id": "bench_cute_0500",
+      "title": "Cute #500",
+      "category": "cute",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_cute_0500/preview.webp",
+      "data": "artworks/bench_cute_0500/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0009",
+      "title": "Fantasy #009",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0009/preview.webp",
+      "data": "artworks/bench_fantasy_0009/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0019",
+      "title": "Fantasy #019",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0019/preview.webp",
+      "data": "artworks/bench_fantasy_0019/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0029",
+      "title": "Fantasy #029",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0029/preview.webp",
+      "data": "artworks/bench_fantasy_0029/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0039",
+      "title": "Fantasy #039",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0039/preview.webp",
+      "data": "artworks/bench_fantasy_0039/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0049",
+      "title": "Fantasy #049",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0049/preview.webp",
+      "data": "artworks/bench_fantasy_0049/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0059",
+      "title": "Fantasy #059",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0059/preview.webp",
+      "data": "artworks/bench_fantasy_0059/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0069",
+      "title": "Fantasy #069",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_fantasy_0069/preview.webp",
+      "data": "artworks/bench_fantasy_0069/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0079",
+      "title": "Fantasy #079",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_fantasy_0079/preview.webp",
+      "data": "artworks/bench_fantasy_0079/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0089",
+      "title": "Fantasy #089",
+      "category": "fantasy",
+      "width": 256,
+      "height": 256,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0089/preview.webp",
+      "data": "artworks/bench_fantasy_0089/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0099",
+      "title": "Fantasy #099",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0099/preview.webp",
+      "data": "artworks/bench_fantasy_0099/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0109",
+      "title": "Fantasy #109",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0109/preview.webp",
+      "data": "artworks/bench_fantasy_0109/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0119",
+      "title": "Fantasy #119",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0119/preview.webp",
+      "data": "artworks/bench_fantasy_0119/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0129",
+      "title": "Fantasy #129",
+      "category": "fantasy",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0129/preview.webp",
+      "data": "artworks/bench_fantasy_0129/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0139",
+      "title": "Fantasy #139",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0139/preview.webp",
+      "data": "artworks/bench_fantasy_0139/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0149",
+      "title": "Fantasy #149",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0149/preview.webp",
+      "data": "artworks/bench_fantasy_0149/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0159",
+      "title": "Fantasy #159",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0159/preview.webp",
+      "data": "artworks/bench_fantasy_0159/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0169",
+      "title": "Fantasy #169",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0169/preview.webp",
+      "data": "artworks/bench_fantasy_0169/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0179",
+      "title": "Fantasy #179",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_fantasy_0179/preview.webp",
+      "data": "artworks/bench_fantasy_0179/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0189",
+      "title": "Fantasy #189",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0189/preview.webp",
+      "data": "artworks/bench_fantasy_0189/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0199",
+      "title": "Fantasy #199",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0199/preview.webp",
+      "data": "artworks/bench_fantasy_0199/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0209",
+      "title": "Fantasy #209",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0209/preview.webp",
+      "data": "artworks/bench_fantasy_0209/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0219",
+      "title": "Fantasy #219",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0219/preview.webp",
+      "data": "artworks/bench_fantasy_0219/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0229",
+      "title": "Fantasy #229",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_fantasy_0229/preview.webp",
+      "data": "artworks/bench_fantasy_0229/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0239",
+      "title": "Fantasy #239",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0239/preview.webp",
+      "data": "artworks/bench_fantasy_0239/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0249",
+      "title": "Fantasy #249",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_fantasy_0249/preview.webp",
+      "data": "artworks/bench_fantasy_0249/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0259",
+      "title": "Fantasy #259",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0259/preview.webp",
+      "data": "artworks/bench_fantasy_0259/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0269",
+      "title": "Fantasy #269",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_fantasy_0269/preview.webp",
+      "data": "artworks/bench_fantasy_0269/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0279",
+      "title": "Fantasy #279",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0279/preview.webp",
+      "data": "artworks/bench_fantasy_0279/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0289",
+      "title": "Fantasy #289",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_fantasy_0289/preview.webp",
+      "data": "artworks/bench_fantasy_0289/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0299",
+      "title": "Fantasy #299",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_fantasy_0299/preview.webp",
+      "data": "artworks/bench_fantasy_0299/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0309",
+      "title": "Fantasy #309",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_fantasy_0309/preview.webp",
+      "data": "artworks/bench_fantasy_0309/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0319",
+      "title": "Fantasy #319",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0319/preview.webp",
+      "data": "artworks/bench_fantasy_0319/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0329",
+      "title": "Fantasy #329",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0329/preview.webp",
+      "data": "artworks/bench_fantasy_0329/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0339",
+      "title": "Fantasy #339",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0339/preview.webp",
+      "data": "artworks/bench_fantasy_0339/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0349",
+      "title": "Fantasy #349",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0349/preview.webp",
+      "data": "artworks/bench_fantasy_0349/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0359",
+      "title": "Fantasy #359",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0359/preview.webp",
+      "data": "artworks/bench_fantasy_0359/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0369",
+      "title": "Fantasy #369",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_fantasy_0369/preview.webp",
+      "data": "artworks/bench_fantasy_0369/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0379",
+      "title": "Fantasy #379",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0379/preview.webp",
+      "data": "artworks/bench_fantasy_0379/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0389",
+      "title": "Fantasy #389",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_fantasy_0389/preview.webp",
+      "data": "artworks/bench_fantasy_0389/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0399",
+      "title": "Fantasy #399",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0399/preview.webp",
+      "data": "artworks/bench_fantasy_0399/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0409",
+      "title": "Fantasy #409",
+      "category": "fantasy",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_fantasy_0409/preview.webp",
+      "data": "artworks/bench_fantasy_0409/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0419",
+      "title": "Fantasy #419",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_fantasy_0419/preview.webp",
+      "data": "artworks/bench_fantasy_0419/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0429",
+      "title": "Fantasy #429",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_fantasy_0429/preview.webp",
+      "data": "artworks/bench_fantasy_0429/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0439",
+      "title": "Fantasy #439",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0439/preview.webp",
+      "data": "artworks/bench_fantasy_0439/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0449",
+      "title": "Fantasy #449",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_fantasy_0449/preview.webp",
+      "data": "artworks/bench_fantasy_0449/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0459",
+      "title": "Fantasy #459",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0459/preview.webp",
+      "data": "artworks/bench_fantasy_0459/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0469",
+      "title": "Fantasy #469",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0469/preview.webp",
+      "data": "artworks/bench_fantasy_0469/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0479",
+      "title": "Fantasy #479",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_fantasy_0479/preview.webp",
+      "data": "artworks/bench_fantasy_0479/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0489",
+      "title": "Fantasy #489",
+      "category": "fantasy",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_fantasy_0489/preview.webp",
+      "data": "artworks/bench_fantasy_0489/coloring.json"
+    },
+    {
+      "id": "bench_fantasy_0499",
+      "title": "Fantasy #499",
+      "category": "fantasy",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_fantasy_0499/preview.webp",
+      "data": "artworks/bench_fantasy_0499/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0003",
+      "title": "Flowers #003",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0003/preview.webp",
+      "data": "artworks/bench_flowers_0003/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0013",
+      "title": "Flowers #013",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0013/preview.webp",
+      "data": "artworks/bench_flowers_0013/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0023",
+      "title": "Flowers #023",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0023/preview.webp",
+      "data": "artworks/bench_flowers_0023/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0033",
+      "title": "Flowers #033",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_flowers_0033/preview.webp",
+      "data": "artworks/bench_flowers_0033/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0043",
+      "title": "Flowers #043",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0043/preview.webp",
+      "data": "artworks/bench_flowers_0043/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0053",
+      "title": "Flowers #053",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0053/preview.webp",
+      "data": "artworks/bench_flowers_0053/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0063",
+      "title": "Flowers #063",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_flowers_0063/preview.webp",
+      "data": "artworks/bench_flowers_0063/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0073",
+      "title": "Flowers #073",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0073/preview.webp",
+      "data": "artworks/bench_flowers_0073/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0083",
+      "title": "Flowers #083",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_flowers_0083/preview.webp",
+      "data": "artworks/bench_flowers_0083/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0093",
+      "title": "Flowers #093",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0093/preview.webp",
+      "data": "artworks/bench_flowers_0093/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0103",
+      "title": "Flowers #103",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0103/preview.webp",
+      "data": "artworks/bench_flowers_0103/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0113",
+      "title": "Flowers #113",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0113/preview.webp",
+      "data": "artworks/bench_flowers_0113/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0123",
+      "title": "Flowers #123",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0123/preview.webp",
+      "data": "artworks/bench_flowers_0123/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0133",
+      "title": "Flowers #133",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0133/preview.webp",
+      "data": "artworks/bench_flowers_0133/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0143",
+      "title": "Flowers #143",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0143/preview.webp",
+      "data": "artworks/bench_flowers_0143/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0153",
+      "title": "Flowers #153",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0153/preview.webp",
+      "data": "artworks/bench_flowers_0153/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0163",
+      "title": "Flowers #163",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0163/preview.webp",
+      "data": "artworks/bench_flowers_0163/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0173",
+      "title": "Flowers #173",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0173/preview.webp",
+      "data": "artworks/bench_flowers_0173/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0183",
+      "title": "Flowers #183",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0183/preview.webp",
+      "data": "artworks/bench_flowers_0183/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0193",
+      "title": "Flowers #193",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_flowers_0193/preview.webp",
+      "data": "artworks/bench_flowers_0193/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0203",
+      "title": "Flowers #203",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0203/preview.webp",
+      "data": "artworks/bench_flowers_0203/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0213",
+      "title": "Flowers #213",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0213/preview.webp",
+      "data": "artworks/bench_flowers_0213/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0223",
+      "title": "Flowers #223",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0223/preview.webp",
+      "data": "artworks/bench_flowers_0223/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0233",
+      "title": "Flowers #233",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_flowers_0233/preview.webp",
+      "data": "artworks/bench_flowers_0233/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0243",
+      "title": "Flowers #243",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0243/preview.webp",
+      "data": "artworks/bench_flowers_0243/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0253",
+      "title": "Flowers #253",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_flowers_0253/preview.webp",
+      "data": "artworks/bench_flowers_0253/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0263",
+      "title": "Flowers #263",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0263/preview.webp",
+      "data": "artworks/bench_flowers_0263/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0273",
+      "title": "Flowers #273",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_flowers_0273/preview.webp",
+      "data": "artworks/bench_flowers_0273/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0283",
+      "title": "Flowers #283",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0283/preview.webp",
+      "data": "artworks/bench_flowers_0283/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0293",
+      "title": "Flowers #293",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_flowers_0293/preview.webp",
+      "data": "artworks/bench_flowers_0293/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0303",
+      "title": "Flowers #303",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_flowers_0303/preview.webp",
+      "data": "artworks/bench_flowers_0303/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0313",
+      "title": "Flowers #313",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0313/preview.webp",
+      "data": "artworks/bench_flowers_0313/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0323",
+      "title": "Flowers #323",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0323/preview.webp",
+      "data": "artworks/bench_flowers_0323/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0333",
+      "title": "Flowers #333",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0333/preview.webp",
+      "data": "artworks/bench_flowers_0333/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0343",
+      "title": "Flowers #343",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_flowers_0343/preview.webp",
+      "data": "artworks/bench_flowers_0343/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0353",
+      "title": "Flowers #353",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0353/preview.webp",
+      "data": "artworks/bench_flowers_0353/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0363",
+      "title": "Flowers #363",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0363/preview.webp",
+      "data": "artworks/bench_flowers_0363/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0373",
+      "title": "Flowers #373",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0373/preview.webp",
+      "data": "artworks/bench_flowers_0373/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0383",
+      "title": "Flowers #383",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0383/preview.webp",
+      "data": "artworks/bench_flowers_0383/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0393",
+      "title": "Flowers #393",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0393/preview.webp",
+      "data": "artworks/bench_flowers_0393/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0403",
+      "title": "Flowers #403",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0403/preview.webp",
+      "data": "artworks/bench_flowers_0403/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0413",
+      "title": "Flowers #413",
+      "category": "flowers",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_flowers_0413/preview.webp",
+      "data": "artworks/bench_flowers_0413/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0423",
+      "title": "Flowers #423",
+      "category": "flowers",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0423/preview.webp",
+      "data": "artworks/bench_flowers_0423/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0433",
+      "title": "Flowers #433",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_flowers_0433/preview.webp",
+      "data": "artworks/bench_flowers_0433/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0443",
+      "title": "Flowers #443",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_flowers_0443/preview.webp",
+      "data": "artworks/bench_flowers_0443/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0453",
+      "title": "Flowers #453",
+      "category": "flowers",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0453/preview.webp",
+      "data": "artworks/bench_flowers_0453/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0463",
+      "title": "Flowers #463",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0463/preview.webp",
+      "data": "artworks/bench_flowers_0463/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0473",
+      "title": "Flowers #473",
+      "category": "flowers",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0473/preview.webp",
+      "data": "artworks/bench_flowers_0473/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0483",
+      "title": "Flowers #483",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_flowers_0483/preview.webp",
+      "data": "artworks/bench_flowers_0483/coloring.json"
+    },
+    {
+      "id": "bench_flowers_0493",
+      "title": "Flowers #493",
+      "category": "flowers",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_flowers_0493/preview.webp",
+      "data": "artworks/bench_flowers_0493/coloring.json"
+    },
+    {
+      "id": "bench_food_0005",
+      "title": "Food #005",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0005/preview.webp",
+      "data": "artworks/bench_food_0005/coloring.json"
+    },
+    {
+      "id": "bench_food_0015",
+      "title": "Food #015",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0015/preview.webp",
+      "data": "artworks/bench_food_0015/coloring.json"
+    },
+    {
+      "id": "bench_food_0025",
+      "title": "Food #025",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0025/preview.webp",
+      "data": "artworks/bench_food_0025/coloring.json"
+    },
+    {
+      "id": "bench_food_0035",
+      "title": "Food #035",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0035/preview.webp",
+      "data": "artworks/bench_food_0035/coloring.json"
+    },
+    {
+      "id": "bench_food_0045",
+      "title": "Food #045",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_food_0045/preview.webp",
+      "data": "artworks/bench_food_0045/coloring.json"
+    },
+    {
+      "id": "bench_food_0055",
+      "title": "Food #055",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_food_0055/preview.webp",
+      "data": "artworks/bench_food_0055/coloring.json"
+    },
+    {
+      "id": "bench_food_0065",
+      "title": "Food #065",
+      "category": "food",
+      "width": 256,
+      "height": 256,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0065/preview.webp",
+      "data": "artworks/bench_food_0065/coloring.json"
+    },
+    {
+      "id": "bench_food_0075",
+      "title": "Food #075",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0075/preview.webp",
+      "data": "artworks/bench_food_0075/coloring.json"
+    },
+    {
+      "id": "bench_food_0085",
+      "title": "Food #085",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0085/preview.webp",
+      "data": "artworks/bench_food_0085/coloring.json"
+    },
+    {
+      "id": "bench_food_0095",
+      "title": "Food #095",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0095/preview.webp",
+      "data": "artworks/bench_food_0095/coloring.json"
+    },
+    {
+      "id": "bench_food_0105",
+      "title": "Food #105",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0105/preview.webp",
+      "data": "artworks/bench_food_0105/coloring.json"
+    },
+    {
+      "id": "bench_food_0115",
+      "title": "Food #115",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0115/preview.webp",
+      "data": "artworks/bench_food_0115/coloring.json"
+    },
+    {
+      "id": "bench_food_0125",
+      "title": "Food #125",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_food_0125/preview.webp",
+      "data": "artworks/bench_food_0125/coloring.json"
+    },
+    {
+      "id": "bench_food_0135",
+      "title": "Food #135",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0135/preview.webp",
+      "data": "artworks/bench_food_0135/coloring.json"
+    },
+    {
+      "id": "bench_food_0145",
+      "title": "Food #145",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0145/preview.webp",
+      "data": "artworks/bench_food_0145/coloring.json"
+    },
+    {
+      "id": "bench_food_0155",
+      "title": "Food #155",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_food_0155/preview.webp",
+      "data": "artworks/bench_food_0155/coloring.json"
+    },
+    {
+      "id": "bench_food_0165",
+      "title": "Food #165",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0165/preview.webp",
+      "data": "artworks/bench_food_0165/coloring.json"
+    },
+    {
+      "id": "bench_food_0175",
+      "title": "Food #175",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0175/preview.webp",
+      "data": "artworks/bench_food_0175/coloring.json"
+    },
+    {
+      "id": "bench_food_0185",
+      "title": "Food #185",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0185/preview.webp",
+      "data": "artworks/bench_food_0185/coloring.json"
+    },
+    {
+      "id": "bench_food_0195",
+      "title": "Food #195",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_food_0195/preview.webp",
+      "data": "artworks/bench_food_0195/coloring.json"
+    },
+    {
+      "id": "bench_food_0205",
+      "title": "Food #205",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0205/preview.webp",
+      "data": "artworks/bench_food_0205/coloring.json"
+    },
+    {
+      "id": "bench_food_0215",
+      "title": "Food #215",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_food_0215/preview.webp",
+      "data": "artworks/bench_food_0215/coloring.json"
+    },
+    {
+      "id": "bench_food_0225",
+      "title": "Food #225",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0225/preview.webp",
+      "data": "artworks/bench_food_0225/coloring.json"
+    },
+    {
+      "id": "bench_food_0235",
+      "title": "Food #235",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0235/preview.webp",
+      "data": "artworks/bench_food_0235/coloring.json"
+    },
+    {
+      "id": "bench_food_0245",
+      "title": "Food #245",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0245/preview.webp",
+      "data": "artworks/bench_food_0245/coloring.json"
+    },
+    {
+      "id": "bench_food_0255",
+      "title": "Food #255",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_food_0255/preview.webp",
+      "data": "artworks/bench_food_0255/coloring.json"
+    },
+    {
+      "id": "bench_food_0265",
+      "title": "Food #265",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_food_0265/preview.webp",
+      "data": "artworks/bench_food_0265/coloring.json"
+    },
+    {
+      "id": "bench_food_0275",
+      "title": "Food #275",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0275/preview.webp",
+      "data": "artworks/bench_food_0275/coloring.json"
+    },
+    {
+      "id": "bench_food_0285",
+      "title": "Food #285",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_food_0285/preview.webp",
+      "data": "artworks/bench_food_0285/coloring.json"
+    },
+    {
+      "id": "bench_food_0295",
+      "title": "Food #295",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0295/preview.webp",
+      "data": "artworks/bench_food_0295/coloring.json"
+    },
+    {
+      "id": "bench_food_0305",
+      "title": "Food #305",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0305/preview.webp",
+      "data": "artworks/bench_food_0305/coloring.json"
+    },
+    {
+      "id": "bench_food_0315",
+      "title": "Food #315",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0315/preview.webp",
+      "data": "artworks/bench_food_0315/coloring.json"
+    },
+    {
+      "id": "bench_food_0325",
+      "title": "Food #325",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_food_0325/preview.webp",
+      "data": "artworks/bench_food_0325/coloring.json"
+    },
+    {
+      "id": "bench_food_0335",
+      "title": "Food #335",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_food_0335/preview.webp",
+      "data": "artworks/bench_food_0335/coloring.json"
+    },
+    {
+      "id": "bench_food_0345",
+      "title": "Food #345",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0345/preview.webp",
+      "data": "artworks/bench_food_0345/coloring.json"
+    },
+    {
+      "id": "bench_food_0355",
+      "title": "Food #355",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0355/preview.webp",
+      "data": "artworks/bench_food_0355/coloring.json"
+    },
+    {
+      "id": "bench_food_0365",
+      "title": "Food #365",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0365/preview.webp",
+      "data": "artworks/bench_food_0365/coloring.json"
+    },
+    {
+      "id": "bench_food_0375",
+      "title": "Food #375",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0375/preview.webp",
+      "data": "artworks/bench_food_0375/coloring.json"
+    },
+    {
+      "id": "bench_food_0385",
+      "title": "Food #385",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_food_0385/preview.webp",
+      "data": "artworks/bench_food_0385/coloring.json"
+    },
+    {
+      "id": "bench_food_0395",
+      "title": "Food #395",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_food_0395/preview.webp",
+      "data": "artworks/bench_food_0395/coloring.json"
+    },
+    {
+      "id": "bench_food_0405",
+      "title": "Food #405",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0405/preview.webp",
+      "data": "artworks/bench_food_0405/coloring.json"
+    },
+    {
+      "id": "bench_food_0415",
+      "title": "Food #415",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0415/preview.webp",
+      "data": "artworks/bench_food_0415/coloring.json"
+    },
+    {
+      "id": "bench_food_0425",
+      "title": "Food #425",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0425/preview.webp",
+      "data": "artworks/bench_food_0425/coloring.json"
+    },
+    {
+      "id": "bench_food_0435",
+      "title": "Food #435",
+      "category": "food",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0435/preview.webp",
+      "data": "artworks/bench_food_0435/coloring.json"
+    },
+    {
+      "id": "bench_food_0445",
+      "title": "Food #445",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_food_0445/preview.webp",
+      "data": "artworks/bench_food_0445/coloring.json"
+    },
+    {
+      "id": "bench_food_0455",
+      "title": "Food #455",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0455/preview.webp",
+      "data": "artworks/bench_food_0455/coloring.json"
+    },
+    {
+      "id": "bench_food_0465",
+      "title": "Food #465",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_food_0465/preview.webp",
+      "data": "artworks/bench_food_0465/coloring.json"
+    },
+    {
+      "id": "bench_food_0475",
+      "title": "Food #475",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_food_0475/preview.webp",
+      "data": "artworks/bench_food_0475/coloring.json"
+    },
+    {
+      "id": "bench_food_0485",
+      "title": "Food #485",
+      "category": "food",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0485/preview.webp",
+      "data": "artworks/bench_food_0485/coloring.json"
+    },
+    {
+      "id": "bench_food_0495",
+      "title": "Food #495",
+      "category": "food",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_food_0495/preview.webp",
+      "data": "artworks/bench_food_0495/coloring.json"
+    },
+    {
+      "id": "bench_nature_0002",
+      "title": "Nature #002",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0002/preview.webp",
+      "data": "artworks/bench_nature_0002/coloring.json"
+    },
+    {
+      "id": "bench_nature_0012",
+      "title": "Nature #012",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0012/preview.webp",
+      "data": "artworks/bench_nature_0012/coloring.json"
+    },
+    {
+      "id": "bench_nature_0022",
+      "title": "Nature #022",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0022/preview.webp",
+      "data": "artworks/bench_nature_0022/coloring.json"
+    },
+    {
+      "id": "bench_nature_0032",
+      "title": "Nature #032",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0032/preview.webp",
+      "data": "artworks/bench_nature_0032/coloring.json"
+    },
+    {
+      "id": "bench_nature_0042",
+      "title": "Nature #042",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0042/preview.webp",
+      "data": "artworks/bench_nature_0042/coloring.json"
+    },
+    {
+      "id": "bench_nature_0052",
+      "title": "Nature #052",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0052/preview.webp",
+      "data": "artworks/bench_nature_0052/coloring.json"
+    },
+    {
+      "id": "bench_nature_0062",
+      "title": "Nature #062",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_nature_0062/preview.webp",
+      "data": "artworks/bench_nature_0062/coloring.json"
+    },
+    {
+      "id": "bench_nature_0072",
+      "title": "Nature #072",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_nature_0072/preview.webp",
+      "data": "artworks/bench_nature_0072/coloring.json"
+    },
+    {
+      "id": "bench_nature_0082",
+      "title": "Nature #082",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0082/preview.webp",
+      "data": "artworks/bench_nature_0082/coloring.json"
+    },
+    {
+      "id": "bench_nature_0092",
+      "title": "Nature #092",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0092/preview.webp",
+      "data": "artworks/bench_nature_0092/coloring.json"
+    },
+    {
+      "id": "bench_nature_0102",
+      "title": "Nature #102",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0102/preview.webp",
+      "data": "artworks/bench_nature_0102/coloring.json"
+    },
+    {
+      "id": "bench_nature_0112",
+      "title": "Nature #112",
+      "category": "nature",
+      "width": 256,
+      "height": 256,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0112/preview.webp",
+      "data": "artworks/bench_nature_0112/coloring.json"
+    },
+    {
+      "id": "bench_nature_0122",
+      "title": "Nature #122",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0122/preview.webp",
+      "data": "artworks/bench_nature_0122/coloring.json"
+    },
+    {
+      "id": "bench_nature_0132",
+      "title": "Nature #132",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0132/preview.webp",
+      "data": "artworks/bench_nature_0132/coloring.json"
+    },
+    {
+      "id": "bench_nature_0142",
+      "title": "Nature #142",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0142/preview.webp",
+      "data": "artworks/bench_nature_0142/coloring.json"
+    },
+    {
+      "id": "bench_nature_0152",
+      "title": "Nature #152",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0152/preview.webp",
+      "data": "artworks/bench_nature_0152/coloring.json"
+    },
+    {
+      "id": "bench_nature_0162",
+      "title": "Nature #162",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0162/preview.webp",
+      "data": "artworks/bench_nature_0162/coloring.json"
+    },
+    {
+      "id": "bench_nature_0172",
+      "title": "Nature #172",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0172/preview.webp",
+      "data": "artworks/bench_nature_0172/coloring.json"
+    },
+    {
+      "id": "bench_nature_0182",
+      "title": "Nature #182",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0182/preview.webp",
+      "data": "artworks/bench_nature_0182/coloring.json"
+    },
+    {
+      "id": "bench_nature_0192",
+      "title": "Nature #192",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_nature_0192/preview.webp",
+      "data": "artworks/bench_nature_0192/coloring.json"
+    },
+    {
+      "id": "bench_nature_0202",
+      "title": "Nature #202",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_nature_0202/preview.webp",
+      "data": "artworks/bench_nature_0202/coloring.json"
+    },
+    {
+      "id": "bench_nature_0212",
+      "title": "Nature #212",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0212/preview.webp",
+      "data": "artworks/bench_nature_0212/coloring.json"
+    },
+    {
+      "id": "bench_nature_0222",
+      "title": "Nature #222",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0222/preview.webp",
+      "data": "artworks/bench_nature_0222/coloring.json"
+    },
+    {
+      "id": "bench_nature_0232",
+      "title": "Nature #232",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0232/preview.webp",
+      "data": "artworks/bench_nature_0232/coloring.json"
+    },
+    {
+      "id": "bench_nature_0242",
+      "title": "Nature #242",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0242/preview.webp",
+      "data": "artworks/bench_nature_0242/coloring.json"
+    },
+    {
+      "id": "bench_nature_0252",
+      "title": "Nature #252",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0252/preview.webp",
+      "data": "artworks/bench_nature_0252/coloring.json"
+    },
+    {
+      "id": "bench_nature_0262",
+      "title": "Nature #262",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_nature_0262/preview.webp",
+      "data": "artworks/bench_nature_0262/coloring.json"
+    },
+    {
+      "id": "bench_nature_0272",
+      "title": "Nature #272",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0272/preview.webp",
+      "data": "artworks/bench_nature_0272/coloring.json"
+    },
+    {
+      "id": "bench_nature_0282",
+      "title": "Nature #282",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_nature_0282/preview.webp",
+      "data": "artworks/bench_nature_0282/coloring.json"
+    },
+    {
+      "id": "bench_nature_0292",
+      "title": "Nature #292",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_nature_0292/preview.webp",
+      "data": "artworks/bench_nature_0292/coloring.json"
+    },
+    {
+      "id": "bench_nature_0302",
+      "title": "Nature #302",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_nature_0302/preview.webp",
+      "data": "artworks/bench_nature_0302/coloring.json"
+    },
+    {
+      "id": "bench_nature_0312",
+      "title": "Nature #312",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0312/preview.webp",
+      "data": "artworks/bench_nature_0312/coloring.json"
+    },
+    {
+      "id": "bench_nature_0322",
+      "title": "Nature #322",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0322/preview.webp",
+      "data": "artworks/bench_nature_0322/coloring.json"
+    },
+    {
+      "id": "bench_nature_0332",
+      "title": "Nature #332",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0332/preview.webp",
+      "data": "artworks/bench_nature_0332/coloring.json"
+    },
+    {
+      "id": "bench_nature_0342",
+      "title": "Nature #342",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0342/preview.webp",
+      "data": "artworks/bench_nature_0342/coloring.json"
+    },
+    {
+      "id": "bench_nature_0352",
+      "title": "Nature #352",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_nature_0352/preview.webp",
+      "data": "artworks/bench_nature_0352/coloring.json"
+    },
+    {
+      "id": "bench_nature_0362",
+      "title": "Nature #362",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0362/preview.webp",
+      "data": "artworks/bench_nature_0362/coloring.json"
+    },
+    {
+      "id": "bench_nature_0372",
+      "title": "Nature #372",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0372/preview.webp",
+      "data": "artworks/bench_nature_0372/coloring.json"
+    },
+    {
+      "id": "bench_nature_0382",
+      "title": "Nature #382",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0382/preview.webp",
+      "data": "artworks/bench_nature_0382/coloring.json"
+    },
+    {
+      "id": "bench_nature_0392",
+      "title": "Nature #392",
+      "category": "nature",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_nature_0392/preview.webp",
+      "data": "artworks/bench_nature_0392/coloring.json"
+    },
+    {
+      "id": "bench_nature_0402",
+      "title": "Nature #402",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0402/preview.webp",
+      "data": "artworks/bench_nature_0402/coloring.json"
+    },
+    {
+      "id": "bench_nature_0412",
+      "title": "Nature #412",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0412/preview.webp",
+      "data": "artworks/bench_nature_0412/coloring.json"
+    },
+    {
+      "id": "bench_nature_0422",
+      "title": "Nature #422",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0422/preview.webp",
+      "data": "artworks/bench_nature_0422/coloring.json"
+    },
+    {
+      "id": "bench_nature_0432",
+      "title": "Nature #432",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0432/preview.webp",
+      "data": "artworks/bench_nature_0432/coloring.json"
+    },
+    {
+      "id": "bench_nature_0442",
+      "title": "Nature #442",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_nature_0442/preview.webp",
+      "data": "artworks/bench_nature_0442/coloring.json"
+    },
+    {
+      "id": "bench_nature_0452",
+      "title": "Nature #452",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0452/preview.webp",
+      "data": "artworks/bench_nature_0452/coloring.json"
+    },
+    {
+      "id": "bench_nature_0462",
+      "title": "Nature #462",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0462/preview.webp",
+      "data": "artworks/bench_nature_0462/coloring.json"
+    },
+    {
+      "id": "bench_nature_0472",
+      "title": "Nature #472",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_nature_0472/preview.webp",
+      "data": "artworks/bench_nature_0472/coloring.json"
+    },
+    {
+      "id": "bench_nature_0482",
+      "title": "Nature #482",
+      "category": "nature",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_nature_0482/preview.webp",
+      "data": "artworks/bench_nature_0482/coloring.json"
+    },
+    {
+      "id": "bench_nature_0492",
+      "title": "Nature #492",
+      "category": "nature",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_nature_0492/preview.webp",
+      "data": "artworks/bench_nature_0492/coloring.json"
+    },
+    {
+      "id": "bench_objects_0008",
+      "title": "Objects #008",
+      "category": "objects",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0008/preview.webp",
+      "data": "artworks/bench_objects_0008/coloring.json"
+    },
+    {
+      "id": "bench_objects_0018",
+      "title": "Objects #018",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0018/preview.webp",
+      "data": "artworks/bench_objects_0018/coloring.json"
+    },
+    {
+      "id": "bench_objects_0028",
+      "title": "Objects #028",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0028/preview.webp",
+      "data": "artworks/bench_objects_0028/coloring.json"
+    },
+    {
+      "id": "bench_objects_0038",
+      "title": "Objects #038",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0038/preview.webp",
+      "data": "artworks/bench_objects_0038/coloring.json"
+    },
+    {
+      "id": "bench_objects_0048",
+      "title": "Objects #048",
+      "category": "objects",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0048/preview.webp",
+      "data": "artworks/bench_objects_0048/coloring.json"
+    },
+    {
+      "id": "bench_objects_0058",
+      "title": "Objects #058",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0058/preview.webp",
+      "data": "artworks/bench_objects_0058/coloring.json"
+    },
+    {
+      "id": "bench_objects_0068",
+      "title": "Objects #068",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_objects_0068/preview.webp",
+      "data": "artworks/bench_objects_0068/coloring.json"
+    },
+    {
+      "id": "bench_objects_0078",
+      "title": "Objects #078",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_objects_0078/preview.webp",
+      "data": "artworks/bench_objects_0078/coloring.json"
+    },
+    {
+      "id": "bench_objects_0088",
+      "title": "Objects #088",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_objects_0088/preview.webp",
+      "data": "artworks/bench_objects_0088/coloring.json"
+    },
+    {
+      "id": "bench_objects_0098",
+      "title": "Objects #098",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0098/preview.webp",
+      "data": "artworks/bench_objects_0098/coloring.json"
+    },
+    {
+      "id": "bench_objects_0108",
+      "title": "Objects #108",
+      "category": "objects",
+      "width": 256,
+      "height": 256,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0108/preview.webp",
+      "data": "artworks/bench_objects_0108/coloring.json"
+    },
+    {
+      "id": "bench_objects_0118",
+      "title": "Objects #118",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0118/preview.webp",
+      "data": "artworks/bench_objects_0118/coloring.json"
+    },
+    {
+      "id": "bench_objects_0128",
+      "title": "Objects #128",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0128/preview.webp",
+      "data": "artworks/bench_objects_0128/coloring.json"
+    },
+    {
+      "id": "bench_objects_0138",
+      "title": "Objects #138",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0138/preview.webp",
+      "data": "artworks/bench_objects_0138/coloring.json"
+    },
+    {
+      "id": "bench_objects_0148",
+      "title": "Objects #148",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0148/preview.webp",
+      "data": "artworks/bench_objects_0148/coloring.json"
+    },
+    {
+      "id": "bench_objects_0158",
+      "title": "Objects #158",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0158/preview.webp",
+      "data": "artworks/bench_objects_0158/coloring.json"
+    },
+    {
+      "id": "bench_objects_0168",
+      "title": "Objects #168",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0168/preview.webp",
+      "data": "artworks/bench_objects_0168/coloring.json"
+    },
+    {
+      "id": "bench_objects_0178",
+      "title": "Objects #178",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0178/preview.webp",
+      "data": "artworks/bench_objects_0178/coloring.json"
+    },
+    {
+      "id": "bench_objects_0188",
+      "title": "Objects #188",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0188/preview.webp",
+      "data": "artworks/bench_objects_0188/coloring.json"
+    },
+    {
+      "id": "bench_objects_0198",
+      "title": "Objects #198",
+      "category": "objects",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_objects_0198/preview.webp",
+      "data": "artworks/bench_objects_0198/coloring.json"
+    },
+    {
+      "id": "bench_objects_0208",
+      "title": "Objects #208",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0208/preview.webp",
+      "data": "artworks/bench_objects_0208/coloring.json"
+    },
+    {
+      "id": "bench_objects_0218",
+      "title": "Objects #218",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0218/preview.webp",
+      "data": "artworks/bench_objects_0218/coloring.json"
+    },
+    {
+      "id": "bench_objects_0228",
+      "title": "Objects #228",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0228/preview.webp",
+      "data": "artworks/bench_objects_0228/coloring.json"
+    },
+    {
+      "id": "bench_objects_0238",
+      "title": "Objects #238",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0238/preview.webp",
+      "data": "artworks/bench_objects_0238/coloring.json"
+    },
+    {
+      "id": "bench_objects_0248",
+      "title": "Objects #248",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0248/preview.webp",
+      "data": "artworks/bench_objects_0248/coloring.json"
+    },
+    {
+      "id": "bench_objects_0258",
+      "title": "Objects #258",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0258/preview.webp",
+      "data": "artworks/bench_objects_0258/coloring.json"
+    },
+    {
+      "id": "bench_objects_0268",
+      "title": "Objects #268",
+      "category": "objects",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0268/preview.webp",
+      "data": "artworks/bench_objects_0268/coloring.json"
+    },
+    {
+      "id": "bench_objects_0278",
+      "title": "Objects #278",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_objects_0278/preview.webp",
+      "data": "artworks/bench_objects_0278/coloring.json"
+    },
+    {
+      "id": "bench_objects_0288",
+      "title": "Objects #288",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 14,
+      "preview": "artworks/bench_objects_0288/preview.webp",
+      "data": "artworks/bench_objects_0288/coloring.json"
+    },
+    {
+      "id": "bench_objects_0298",
+      "title": "Objects #298",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0298/preview.webp",
+      "data": "artworks/bench_objects_0298/coloring.json"
+    },
+    {
+      "id": "bench_objects_0308",
+      "title": "Objects #308",
+      "category": "objects",
+      "width": 256,
+      "height": 256,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0308/preview.webp",
+      "data": "artworks/bench_objects_0308/coloring.json"
+    },
+    {
+      "id": "bench_objects_0318",
+      "title": "Objects #318",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0318/preview.webp",
+      "data": "artworks/bench_objects_0318/coloring.json"
+    },
+    {
+      "id": "bench_objects_0328",
+      "title": "Objects #328",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0328/preview.webp",
+      "data": "artworks/bench_objects_0328/coloring.json"
+    },
+    {
+      "id": "bench_objects_0338",
+      "title": "Objects #338",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0338/preview.webp",
+      "data": "artworks/bench_objects_0338/coloring.json"
+    },
+    {
+      "id": "bench_objects_0348",
+      "title": "Objects #348",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_objects_0348/preview.webp",
+      "data": "artworks/bench_objects_0348/coloring.json"
+    },
+    {
+      "id": "bench_objects_0358",
+      "title": "Objects #358",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0358/preview.webp",
+      "data": "artworks/bench_objects_0358/coloring.json"
+    },
+    {
+      "id": "bench_objects_0368",
+      "title": "Objects #368",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_objects_0368/preview.webp",
+      "data": "artworks/bench_objects_0368/coloring.json"
+    },
+    {
+      "id": "bench_objects_0378",
+      "title": "Objects #378",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0378/preview.webp",
+      "data": "artworks/bench_objects_0378/coloring.json"
+    },
+    {
+      "id": "bench_objects_0388",
+      "title": "Objects #388",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0388/preview.webp",
+      "data": "artworks/bench_objects_0388/coloring.json"
+    },
+    {
+      "id": "bench_objects_0398",
+      "title": "Objects #398",
+      "category": "objects",
+      "width": 128,
+      "height": 128,
+      "colorCount": 11,
+      "preview": "artworks/bench_objects_0398/preview.webp",
+      "data": "artworks/bench_objects_0398/coloring.json"
+    },
+    {
+      "id": "bench_objects_0408",
+      "title": "Objects #408",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0408/preview.webp",
+      "data": "artworks/bench_objects_0408/coloring.json"
+    },
+    {
+      "id": "bench_objects_0418",
+      "title": "Objects #418",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0418/preview.webp",
+      "data": "artworks/bench_objects_0418/coloring.json"
+    },
+    {
+      "id": "bench_objects_0428",
+      "title": "Objects #428",
+      "category": "objects",
+      "width": 256,
+      "height": 256,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0428/preview.webp",
+      "data": "artworks/bench_objects_0428/coloring.json"
+    },
+    {
+      "id": "bench_objects_0438",
+      "title": "Objects #438",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_objects_0438/preview.webp",
+      "data": "artworks/bench_objects_0438/coloring.json"
+    },
+    {
+      "id": "bench_objects_0448",
+      "title": "Objects #448",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_objects_0448/preview.webp",
+      "data": "artworks/bench_objects_0448/coloring.json"
+    },
+    {
+      "id": "bench_objects_0458",
+      "title": "Objects #458",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0458/preview.webp",
+      "data": "artworks/bench_objects_0458/coloring.json"
+    },
+    {
+      "id": "bench_objects_0468",
+      "title": "Objects #468",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_objects_0468/preview.webp",
+      "data": "artworks/bench_objects_0468/coloring.json"
+    },
+    {
+      "id": "bench_objects_0478",
+      "title": "Objects #478",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0478/preview.webp",
+      "data": "artworks/bench_objects_0478/coloring.json"
+    },
+    {
+      "id": "bench_objects_0488",
+      "title": "Objects #488",
+      "category": "objects",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_objects_0488/preview.webp",
+      "data": "artworks/bench_objects_0488/coloring.json"
+    },
+    {
+      "id": "bench_objects_0498",
+      "title": "Objects #498",
+      "category": "objects",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_objects_0498/preview.webp",
+      "data": "artworks/bench_objects_0498/coloring.json"
+    },
+    {
+      "id": "bench_sports_0007",
+      "title": "Sports #007",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0007/preview.webp",
+      "data": "artworks/bench_sports_0007/coloring.json"
+    },
+    {
+      "id": "bench_sports_0017",
+      "title": "Sports #017",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0017/preview.webp",
+      "data": "artworks/bench_sports_0017/coloring.json"
+    },
+    {
+      "id": "bench_sports_0027",
+      "title": "Sports #027",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0027/preview.webp",
+      "data": "artworks/bench_sports_0027/coloring.json"
+    },
+    {
+      "id": "bench_sports_0037",
+      "title": "Sports #037",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0037/preview.webp",
+      "data": "artworks/bench_sports_0037/coloring.json"
+    },
+    {
+      "id": "bench_sports_0047",
+      "title": "Sports #047",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0047/preview.webp",
+      "data": "artworks/bench_sports_0047/coloring.json"
+    },
+    {
+      "id": "bench_sports_0057",
+      "title": "Sports #057",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_sports_0057/preview.webp",
+      "data": "artworks/bench_sports_0057/coloring.json"
+    },
+    {
+      "id": "bench_sports_0067",
+      "title": "Sports #067",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0067/preview.webp",
+      "data": "artworks/bench_sports_0067/coloring.json"
+    },
+    {
+      "id": "bench_sports_0077",
+      "title": "Sports #077",
+      "category": "sports",
+      "width": 256,
+      "height": 256,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0077/preview.webp",
+      "data": "artworks/bench_sports_0077/coloring.json"
+    },
+    {
+      "id": "bench_sports_0087",
+      "title": "Sports #087",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_sports_0087/preview.webp",
+      "data": "artworks/bench_sports_0087/coloring.json"
+    },
+    {
+      "id": "bench_sports_0097",
+      "title": "Sports #097",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0097/preview.webp",
+      "data": "artworks/bench_sports_0097/coloring.json"
+    },
+    {
+      "id": "bench_sports_0107",
+      "title": "Sports #107",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0107/preview.webp",
+      "data": "artworks/bench_sports_0107/coloring.json"
+    },
+    {
+      "id": "bench_sports_0117",
+      "title": "Sports #117",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0117/preview.webp",
+      "data": "artworks/bench_sports_0117/coloring.json"
+    },
+    {
+      "id": "bench_sports_0127",
+      "title": "Sports #127",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0127/preview.webp",
+      "data": "artworks/bench_sports_0127/coloring.json"
+    },
+    {
+      "id": "bench_sports_0137",
+      "title": "Sports #137",
+      "category": "sports",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0137/preview.webp",
+      "data": "artworks/bench_sports_0137/coloring.json"
+    },
+    {
+      "id": "bench_sports_0147",
+      "title": "Sports #147",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_sports_0147/preview.webp",
+      "data": "artworks/bench_sports_0147/coloring.json"
+    },
+    {
+      "id": "bench_sports_0157",
+      "title": "Sports #157",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0157/preview.webp",
+      "data": "artworks/bench_sports_0157/coloring.json"
+    },
+    {
+      "id": "bench_sports_0167",
+      "title": "Sports #167",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0167/preview.webp",
+      "data": "artworks/bench_sports_0167/coloring.json"
+    },
+    {
+      "id": "bench_sports_0177",
+      "title": "Sports #177",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0177/preview.webp",
+      "data": "artworks/bench_sports_0177/coloring.json"
+    },
+    {
+      "id": "bench_sports_0187",
+      "title": "Sports #187",
+      "category": "sports",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0187/preview.webp",
+      "data": "artworks/bench_sports_0187/coloring.json"
+    },
+    {
+      "id": "bench_sports_0197",
+      "title": "Sports #197",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 14,
+      "preview": "artworks/bench_sports_0197/preview.webp",
+      "data": "artworks/bench_sports_0197/coloring.json"
+    },
+    {
+      "id": "bench_sports_0207",
+      "title": "Sports #207",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_sports_0207/preview.webp",
+      "data": "artworks/bench_sports_0207/coloring.json"
+    },
+    {
+      "id": "bench_sports_0217",
+      "title": "Sports #217",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0217/preview.webp",
+      "data": "artworks/bench_sports_0217/coloring.json"
+    },
+    {
+      "id": "bench_sports_0227",
+      "title": "Sports #227",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0227/preview.webp",
+      "data": "artworks/bench_sports_0227/coloring.json"
+    },
+    {
+      "id": "bench_sports_0237",
+      "title": "Sports #237",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0237/preview.webp",
+      "data": "artworks/bench_sports_0237/coloring.json"
+    },
+    {
+      "id": "bench_sports_0247",
+      "title": "Sports #247",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_sports_0247/preview.webp",
+      "data": "artworks/bench_sports_0247/coloring.json"
+    },
+    {
+      "id": "bench_sports_0257",
+      "title": "Sports #257",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0257/preview.webp",
+      "data": "artworks/bench_sports_0257/coloring.json"
+    },
+    {
+      "id": "bench_sports_0267",
+      "title": "Sports #267",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0267/preview.webp",
+      "data": "artworks/bench_sports_0267/coloring.json"
+    },
+    {
+      "id": "bench_sports_0277",
+      "title": "Sports #277",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0277/preview.webp",
+      "data": "artworks/bench_sports_0277/coloring.json"
+    },
+    {
+      "id": "bench_sports_0287",
+      "title": "Sports #287",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0287/preview.webp",
+      "data": "artworks/bench_sports_0287/coloring.json"
+    },
+    {
+      "id": "bench_sports_0297",
+      "title": "Sports #297",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0297/preview.webp",
+      "data": "artworks/bench_sports_0297/coloring.json"
+    },
+    {
+      "id": "bench_sports_0307",
+      "title": "Sports #307",
+      "category": "sports",
+      "width": 256,
+      "height": 256,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0307/preview.webp",
+      "data": "artworks/bench_sports_0307/coloring.json"
+    },
+    {
+      "id": "bench_sports_0317",
+      "title": "Sports #317",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0317/preview.webp",
+      "data": "artworks/bench_sports_0317/coloring.json"
+    },
+    {
+      "id": "bench_sports_0327",
+      "title": "Sports #327",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0327/preview.webp",
+      "data": "artworks/bench_sports_0327/coloring.json"
+    },
+    {
+      "id": "bench_sports_0337",
+      "title": "Sports #337",
+      "category": "sports",
+      "width": 256,
+      "height": 256,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0337/preview.webp",
+      "data": "artworks/bench_sports_0337/coloring.json"
+    },
+    {
+      "id": "bench_sports_0347",
+      "title": "Sports #347",
+      "category": "sports",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0347/preview.webp",
+      "data": "artworks/bench_sports_0347/coloring.json"
+    },
+    {
+      "id": "bench_sports_0357",
+      "title": "Sports #357",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0357/preview.webp",
+      "data": "artworks/bench_sports_0357/coloring.json"
+    },
+    {
+      "id": "bench_sports_0367",
+      "title": "Sports #367",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0367/preview.webp",
+      "data": "artworks/bench_sports_0367/coloring.json"
+    },
+    {
+      "id": "bench_sports_0377",
+      "title": "Sports #377",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0377/preview.webp",
+      "data": "artworks/bench_sports_0377/coloring.json"
+    },
+    {
+      "id": "bench_sports_0387",
+      "title": "Sports #387",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0387/preview.webp",
+      "data": "artworks/bench_sports_0387/coloring.json"
+    },
+    {
+      "id": "bench_sports_0397",
+      "title": "Sports #397",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0397/preview.webp",
+      "data": "artworks/bench_sports_0397/coloring.json"
+    },
+    {
+      "id": "bench_sports_0407",
+      "title": "Sports #407",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0407/preview.webp",
+      "data": "artworks/bench_sports_0407/coloring.json"
+    },
+    {
+      "id": "bench_sports_0417",
+      "title": "Sports #417",
+      "category": "sports",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_sports_0417/preview.webp",
+      "data": "artworks/bench_sports_0417/coloring.json"
+    },
+    {
+      "id": "bench_sports_0427",
+      "title": "Sports #427",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_sports_0427/preview.webp",
+      "data": "artworks/bench_sports_0427/coloring.json"
+    },
+    {
+      "id": "bench_sports_0437",
+      "title": "Sports #437",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0437/preview.webp",
+      "data": "artworks/bench_sports_0437/coloring.json"
+    },
+    {
+      "id": "bench_sports_0447",
+      "title": "Sports #447",
+      "category": "sports",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0447/preview.webp",
+      "data": "artworks/bench_sports_0447/coloring.json"
+    },
+    {
+      "id": "bench_sports_0457",
+      "title": "Sports #457",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_sports_0457/preview.webp",
+      "data": "artworks/bench_sports_0457/coloring.json"
+    },
+    {
+      "id": "bench_sports_0467",
+      "title": "Sports #467",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0467/preview.webp",
+      "data": "artworks/bench_sports_0467/coloring.json"
+    },
+    {
+      "id": "bench_sports_0477",
+      "title": "Sports #477",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0477/preview.webp",
+      "data": "artworks/bench_sports_0477/coloring.json"
+    },
+    {
+      "id": "bench_sports_0487",
+      "title": "Sports #487",
+      "category": "sports",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_sports_0487/preview.webp",
+      "data": "artworks/bench_sports_0487/coloring.json"
+    },
+    {
+      "id": "bench_sports_0497",
+      "title": "Sports #497",
+      "category": "sports",
+      "width": 256,
+      "height": 256,
+      "colorCount": 13,
+      "preview": "artworks/bench_sports_0497/preview.webp",
+      "data": "artworks/bench_sports_0497/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0004",
+      "title": "Vehicles #004",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0004/preview.webp",
+      "data": "artworks/bench_vehicles_0004/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0014",
+      "title": "Vehicles #014",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0014/preview.webp",
+      "data": "artworks/bench_vehicles_0014/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0024",
+      "title": "Vehicles #024",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0024/preview.webp",
+      "data": "artworks/bench_vehicles_0024/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0034",
+      "title": "Vehicles #034",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0034/preview.webp",
+      "data": "artworks/bench_vehicles_0034/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0044",
+      "title": "Vehicles #044",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0044/preview.webp",
+      "data": "artworks/bench_vehicles_0044/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0054",
+      "title": "Vehicles #054",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0054/preview.webp",
+      "data": "artworks/bench_vehicles_0054/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0064",
+      "title": "Vehicles #064",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0064/preview.webp",
+      "data": "artworks/bench_vehicles_0064/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0074",
+      "title": "Vehicles #074",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0074/preview.webp",
+      "data": "artworks/bench_vehicles_0074/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0084",
+      "title": "Vehicles #084",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0084/preview.webp",
+      "data": "artworks/bench_vehicles_0084/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0094",
+      "title": "Vehicles #094",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0094/preview.webp",
+      "data": "artworks/bench_vehicles_0094/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0104",
+      "title": "Vehicles #104",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0104/preview.webp",
+      "data": "artworks/bench_vehicles_0104/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0114",
+      "title": "Vehicles #114",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 10,
+      "preview": "artworks/bench_vehicles_0114/preview.webp",
+      "data": "artworks/bench_vehicles_0114/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0124",
+      "title": "Vehicles #124",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0124/preview.webp",
+      "data": "artworks/bench_vehicles_0124/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0134",
+      "title": "Vehicles #134",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0134/preview.webp",
+      "data": "artworks/bench_vehicles_0134/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0144",
+      "title": "Vehicles #144",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_vehicles_0144/preview.webp",
+      "data": "artworks/bench_vehicles_0144/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0154",
+      "title": "Vehicles #154",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0154/preview.webp",
+      "data": "artworks/bench_vehicles_0154/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0164",
+      "title": "Vehicles #164",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0164/preview.webp",
+      "data": "artworks/bench_vehicles_0164/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0174",
+      "title": "Vehicles #174",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0174/preview.webp",
+      "data": "artworks/bench_vehicles_0174/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0184",
+      "title": "Vehicles #184",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0184/preview.webp",
+      "data": "artworks/bench_vehicles_0184/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0194",
+      "title": "Vehicles #194",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0194/preview.webp",
+      "data": "artworks/bench_vehicles_0194/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0204",
+      "title": "Vehicles #204",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0204/preview.webp",
+      "data": "artworks/bench_vehicles_0204/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0214",
+      "title": "Vehicles #214",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0214/preview.webp",
+      "data": "artworks/bench_vehicles_0214/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0224",
+      "title": "Vehicles #224",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0224/preview.webp",
+      "data": "artworks/bench_vehicles_0224/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0234",
+      "title": "Vehicles #234",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_vehicles_0234/preview.webp",
+      "data": "artworks/bench_vehicles_0234/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0244",
+      "title": "Vehicles #244",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0244/preview.webp",
+      "data": "artworks/bench_vehicles_0244/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0254",
+      "title": "Vehicles #254",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 10,
+      "preview": "artworks/bench_vehicles_0254/preview.webp",
+      "data": "artworks/bench_vehicles_0254/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0264",
+      "title": "Vehicles #264",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0264/preview.webp",
+      "data": "artworks/bench_vehicles_0264/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0274",
+      "title": "Vehicles #274",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0274/preview.webp",
+      "data": "artworks/bench_vehicles_0274/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0284",
+      "title": "Vehicles #284",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0284/preview.webp",
+      "data": "artworks/bench_vehicles_0284/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0294",
+      "title": "Vehicles #294",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0294/preview.webp",
+      "data": "artworks/bench_vehicles_0294/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0304",
+      "title": "Vehicles #304",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0304/preview.webp",
+      "data": "artworks/bench_vehicles_0304/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0314",
+      "title": "Vehicles #314",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0314/preview.webp",
+      "data": "artworks/bench_vehicles_0314/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0324",
+      "title": "Vehicles #324",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0324/preview.webp",
+      "data": "artworks/bench_vehicles_0324/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0334",
+      "title": "Vehicles #334",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0334/preview.webp",
+      "data": "artworks/bench_vehicles_0334/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0344",
+      "title": "Vehicles #344",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0344/preview.webp",
+      "data": "artworks/bench_vehicles_0344/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0354",
+      "title": "Vehicles #354",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0354/preview.webp",
+      "data": "artworks/bench_vehicles_0354/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0364",
+      "title": "Vehicles #364",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0364/preview.webp",
+      "data": "artworks/bench_vehicles_0364/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0374",
+      "title": "Vehicles #374",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 10,
+      "preview": "artworks/bench_vehicles_0374/preview.webp",
+      "data": "artworks/bench_vehicles_0374/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0384",
+      "title": "Vehicles #384",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0384/preview.webp",
+      "data": "artworks/bench_vehicles_0384/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0394",
+      "title": "Vehicles #394",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0394/preview.webp",
+      "data": "artworks/bench_vehicles_0394/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0404",
+      "title": "Vehicles #404",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 11,
+      "preview": "artworks/bench_vehicles_0404/preview.webp",
+      "data": "artworks/bench_vehicles_0404/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0414",
+      "title": "Vehicles #414",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 14,
+      "preview": "artworks/bench_vehicles_0414/preview.webp",
+      "data": "artworks/bench_vehicles_0414/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0424",
+      "title": "Vehicles #424",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0424/preview.webp",
+      "data": "artworks/bench_vehicles_0424/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0434",
+      "title": "Vehicles #434",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 13,
+      "preview": "artworks/bench_vehicles_0434/preview.webp",
+      "data": "artworks/bench_vehicles_0434/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0444",
+      "title": "Vehicles #444",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0444/preview.webp",
+      "data": "artworks/bench_vehicles_0444/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0454",
+      "title": "Vehicles #454",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0454/preview.webp",
+      "data": "artworks/bench_vehicles_0454/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0464",
+      "title": "Vehicles #464",
+      "category": "vehicles",
+      "width": 128,
+      "height": 128,
+      "colorCount": 15,
+      "preview": "artworks/bench_vehicles_0464/preview.webp",
+      "data": "artworks/bench_vehicles_0464/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0474",
+      "title": "Vehicles #474",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0474/preview.webp",
+      "data": "artworks/bench_vehicles_0474/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0484",
+      "title": "Vehicles #484",
+      "category": "vehicles",
+      "width": 32,
+      "height": 32,
+      "colorCount": 12,
+      "preview": "artworks/bench_vehicles_0484/preview.webp",
+      "data": "artworks/bench_vehicles_0484/coloring.json"
+    },
+    {
+      "id": "bench_vehicles_0494",
+      "title": "Vehicles #494",
+      "category": "vehicles",
+      "width": 64,
+      "height": 64,
+      "colorCount": 16,
+      "preview": "artworks/bench_vehicles_0494/preview.webp",
+      "data": "artworks/bench_vehicles_0494/coloring.json"
+    },
+    {
+      "id": "cat_0001",
+      "title": "Orange Kitty",
+      "category": "animals",
+      "width": 64,
+      "height": 64,
+      "colorCount": 12,
+      "preview": "artworks/cat_0001/preview.webp",
+      "data": "artworks/cat_0001/coloring.json"
+    },
+    {
+      "id": "flower_0001",
+      "title": "Sun Flower",
+      "category": "flowers",
+      "width": 128,
+      "height": 128,
+      "colorCount": 14,
+      "preview": "artworks/flower_0001/preview.webp",
+      "data": "artworks/flower_0001/coloring.json"
+    },
+    {
+      "id": "heart_0001",
+      "title": "Pixel Heart",
+      "category": "cute",
+      "width": 32,
+      "height": 32,
+      "colorCount": 8,
+      "preview": "artworks/heart_0001/preview.webp",
+      "data": "artworks/heart_0001/coloring.json"
+    }
+  ]
+}

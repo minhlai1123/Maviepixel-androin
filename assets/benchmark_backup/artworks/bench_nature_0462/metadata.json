@@ -1,0 +1,13 @@
+{
+  "id": "bench_nature_0462",
+  "title": "Nature #462",
+  "category": "nature",
+  "width": 32,
+  "height": 32,
+  "colorCount": 12,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

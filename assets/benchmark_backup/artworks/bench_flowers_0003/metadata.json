@@ -1,0 +1,13 @@
+{
+  "id": "bench_flowers_0003",
+  "title": "Flowers #003",
+  "category": "flowers",
+  "width": 64,
+  "height": 64,
+  "colorCount": 16,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

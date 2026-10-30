@@ -1,0 +1,13 @@
+{
+  "id": "bench_food_0385",
+  "title": "Food #385",
+  "category": "food",
+  "width": 64,
+  "height": 64,
+  "colorCount": 13,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

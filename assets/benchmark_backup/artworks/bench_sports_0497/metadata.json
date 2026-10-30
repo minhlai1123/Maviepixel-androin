@@ -1,0 +1,13 @@
+{
+  "id": "bench_sports_0497",
+  "title": "Sports #497",
+  "category": "sports",
+  "width": 256,
+  "height": 256,
+  "colorCount": 13,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

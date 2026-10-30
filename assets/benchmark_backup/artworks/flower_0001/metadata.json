@@ -1,0 +1,13 @@
+{
+  "id": "flower_0001",
+  "title": "Sun Flower",
+  "category": "flowers",
+  "width": 128,
+  "height": 128,
+  "colorCount": 14,
+  "source": {
+    "type": "original",
+    "url": null,
+    "license": "CC0 / Public Domain"
+  }
+}

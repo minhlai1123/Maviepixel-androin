@@ -1,0 +1,13 @@
+{
+  "id": "bench_animals_0281",
+  "title": "Animals #281",
+  "category": "animals",
+  "width": 64,
+  "height": 64,
+  "colorCount": 12,
+  "source": {
+    "type": "benchmark",
+    "url": null,
+    "license": "Benchmark Synthetic Test"
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "datasetVersion": 1,
+  "pipelineVersion": "1.0.0",
+  "generatedAt": "2026-09-22T14:37:23.380016",
+  "totalArtworks": 500,
+  "productionArtworks": 500,
+  "benchmarkArtworks": 0,
+  "categoryCounts": {
+    "animals": 50,
+    "buildings": 50,
+    "cute": 50,
+    "fantasy": 50,
+    "flowers": 50,
+    "food": 50,
+    "nature": 50,
+    "objects": 50,
+    "sports": 50,
+    "vehicles": 50
+  },
+  "resolutionDistribution": {
+    "64x64": 500
+  },
+  "colorDistribution": {
+    "11-16": 143,
+    "8-10": 357
+  }
+}
