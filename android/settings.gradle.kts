@@ -2,10 +2,19 @@ pluginManagement {
     val flutterSdkPath =
         run {
             val properties = java.util.Properties()
-            file("local.properties").inputStream().use { properties.load(it) }
-            val flutterSdkPath = properties.getProperty("flutter.sdk")
-            require(flutterSdkPath != null) { "flutter.sdk not set in local.properties" }
-            flutterSdkPath
+            file("local.properties").let { localPropertiesFile ->
+                if (localPropertiesFile.exists()) {
+                    localPropertiesFile.inputStream().use { properties.load(it) }
+                }
+            }
+            val flutterSdk = properties.getProperty("flutter.sdk")
+                ?: System.getenv("FLUTTER_ROOT")
+                ?: System.getenv("FLUTTER_HOME")
+            require(flutterSdk != null) {
+                "flutter.sdk not set in local.properties and FLUTTER_ROOT/FLUTTER_HOME environment variable is not set. " +
+                "Please set flutter.sdk in local.properties (e.g. flutter.sdk=/path/to/flutter) or run 'flutter pub get' from the project root."
+            }
+            flutterSdk
         }
 
     includeBuild("$flutterSdkPath/packages/flutter_tools/gradle")
