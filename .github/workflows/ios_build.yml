@@ -34,6 +34,7 @@ jobs:
 
       - name: Build iOS App (Release, unsigned)
         run: |
+          rm -f ios/Podfile ios/Podfile.lock
           flutter build ios --release --no-codesign
 
       - name: Package Payload into IPA
